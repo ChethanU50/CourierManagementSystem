@@ -1,0 +1,6 @@
+101,Rahul,Chethan,Mysore,Bangalore,2.5,125.0,Booked
+102,Arun,Kiran,Bangalore,Chennai,1.5,75.0,In Transit
+103,Priya,Ananya,Mysore,Hyderabad,3.0,150.0,Out For Delivery
+104,Manoj,Suresh,Delhi,Mumbai,4.5,225.0,Delivered
+105,Divya,Meghana,Bangalore,Mysore,2.0,100.0,Booked
+121,Chethan,Raju,Mysore,Bangalore,2.0,100.0,Out For Delivery
